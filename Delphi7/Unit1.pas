@@ -308,3 +308,8 @@ begin
 end;
 //---------------------------------------------
 end.
+
+// test memo brtelok
+(*
+test message create 23-56 24-12-2026
+)*
