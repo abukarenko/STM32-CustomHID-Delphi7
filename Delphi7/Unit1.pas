@@ -311,5 +311,5 @@ end.
 
 // test memo brtelok
 (*
-test message create 23-56 24-12-2026
+Лена поехала на макияж
 )*
